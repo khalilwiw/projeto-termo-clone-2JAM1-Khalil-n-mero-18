@@ -1,0 +1,1 @@
+# projeto-termo-clone-2JAM1-Khalil-n-mero-18
